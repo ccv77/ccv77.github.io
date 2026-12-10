@@ -20,5 +20,6 @@ Diese Seite ist eine Einführung in vergangene / zukünftige Projekte und wichti
 1.  [Umbau des Brennholzlagers 2022-2023](./projects/renovat_depozit_lemne/)
 1.  [Pool Umbau 2023](./projects/schimbat_piscina/)
 1.  [Anhänger Spriegelbau 2023](./projects/remorcuta_cadru/)
+1.  [Photovoltaikanlage 2025](./projects/pv_anlage/)
 
 ### [Mein Lebenslauf](./my-cv/)

@@ -20,6 +20,7 @@ Acest site este o introducere a mea, a proiectelor din trecut / viitor și a mom
 1.  [Reconstituirea depozitului de lemne 2022-2023](./projects/renovat_depozit_lemne/)
 1.  [Schimbat piscina 2023](./projects/schimbat_piscina/)
 1.  [Construcţia cadru metalic pentru remorcuţa 2023](./projects/remorcuta_cadru/)
+1.  [Instalaţie fotovoltaică 2025](./projects/pv_anlage/)
 
 ### [CV meu](./my-cv/)
 <!-- ăîşţâ ȘȚÎ -->
