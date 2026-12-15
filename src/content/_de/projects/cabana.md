@@ -4,7 +4,6 @@ project: cabana
 
 # Proiectul Cabana
 
-După ce m-am însurat, cu banii de la nuntă m-am hotărît să îmi cumpăr un petic de pământ (aprox 2000 m2).
-Apoi m-am anagajat La Roche Romania ca reprezentat medical, după terminarea facultăţii. Din plictiseală am zis ia să-mi fac o mică cabană, cu proiect, fundaţie, tot ce trebe.
+Nach der Hochzeit habe ich mich entschieden, mit dem Hochzeitsgeld ein Stück Land zu kaufen (ca. 2000 m²). Danach habe ich nach dem Studium bei Roche Rumänien als Pharmareferent angefangen. Aus Langeweile habe ich mir gesagt, ich baue mir ein kleines Häuschen, mit Plan, Fundament, allem, was dazugehört.
 
-Iată ce a ieşit. Vă avertizez că o să mai vedeţi tot felu de pungaşi, :) prin poze ...
+Hier ist das Ergebnis. Ich warne euch, ihr werdet auf den Fotos allerlei Gauner sehen :) ...

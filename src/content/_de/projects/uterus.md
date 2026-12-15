@@ -4,9 +4,9 @@ project: uterus
 
 # Proiectul Uterus
 
-Este o capodopera inginereasca. Dupa anul 2030 o sa apara un documentar pe [National Gegrafic](https://www.nationalgeographic.com/) explicand motivatia plus minunea inginerasca care a ajutat la punera in opera a proiectului.
-In zilele noastre nici o scoala de constructii nu poate explica cum a fost implementat acest proiect. Se lucreaza la documentarea lui ca a 9 minune a lumii (unii chiar spun ca e posibil sa fie documentate chiar 2 sau 3 noi minuni ale lumii din acest proiect).
+Es ist ein technisches Meisterwerk. Nach dem Jahr 2030 wird auf [National Geographic](https://www.nationalgeographic.com/) eine Dokumentation erscheinen, die die Beweggründe und das technische Wunder erklärt, die bei der Umsetzung des Projekts geholfen haben.
+Heutzutage kann keine Bauschule erklären, wie dieses Projekt umgesetzt wurde. Man arbeitet daran, es als 9. Weltwunder zu dokumentieren (manche sagen sogar, dass aus diesem Projekt möglicherweise gleich 2 oder 3 neue Weltwunder dokumentiert werden könnten).
 
-Multi se intreaba de unde numele de **Uterus**? Simplu, Johan, prietenul Monicai l-a dat la un moment dat, asociind noua incapere cu uterul mamei unde un copil se simte protejat. Nu cred ca Johan la momentul acela stia de alte proiecte anteriare si de "febra" de a sapa cu propriile maini sub pamint. Altii l-ar fi numit [**Fintanita relizata**](../fantanita/fantanita.html)!
+Viele fragen sich, woher der Name **Uterus** kommt. Ganz einfach: Johan, Monicas Freund, hat ihn irgendwann vergeben, indem er den neuen Raum mit dem Mutterleib verglich, in dem sich ein Kind geborgen fühlt. Ich glaube nicht, dass Johan damals von den früheren Projekten wusste und vom "Fieber", mit den eigenen Händen unter der Erde zu graben. Andere hätten es [**Brunnen geschafft**](../fantanita/fantanita.html) genannt!
 
-Iată ce a ieşit ...
+Hier ist das Ergebnis ...

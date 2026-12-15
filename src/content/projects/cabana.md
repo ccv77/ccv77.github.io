@@ -4,7 +4,6 @@ project: cabana
 
 # Project My Chalet
 
-După ce m-am însurat, cu banii de la nuntă m-am hotărît să îmi cumpăr un petic de pământ (aprox 2000 m2).
-Apoi m-am anagajat La Roche Romania ca reprezentat medical, după terminarea facultăţii. Din plictiseală am zis ia să-mi fac o mică cabană, cu proiect, fundaţie, tot ce trebe.
+After I got married, I decided to use the wedding money to buy a plot of land (about 2000 m²). Then, after finishing university, I got a job at Roche Romania as a medical representative. Out of boredom I said to myself, why not build a small chalet, with a design, foundation, everything it takes.
 
-Iată ce a ieşit. Vă avertizez că o să mai vedeţi tot felu de pungaşi, :) prin poze ...
+Here is what came out. I warn you that you will see all kinds of rascals :) in the photos ...
